@@ -2,26 +2,90 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kelp Call</title>
-<meta name="description" content="Underwater visibility forecast for West Coast dive spots, Baja California to British Columbia.">
-<link rel="stylesheet" href="site.css">
+<meta name="claude:search" content="Launch page for Kelp Call, an iPhone app that forecasts underwater visibility for West Coast dive spots for spearfishers, freedivers and scuba divers. Cream and black club-patch look with sea-blue accents, condensed headlines and a real app screenshot. A product landing page with an App Store link, coverage, how the forecast works and privacy.">
+<meta name="description" content="Hour-by-hour underwater visibility forecasts for 549 dive spots from Baja California to British Columbia. Free for iPhone.">
+<meta property="og:title" content="Kelp Call: West Coast dive visibility">
+<meta property="og:description" content="Hour-by-hour underwater visibility for 549 dive spots, Baja to British Columbia. Free for iPhone.">
+<meta property="og:image" content="img/patch.png">
+<meta name="theme-color" content="#111316">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/BarlowCondensed-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
 </head>
 <body>
-<main>
-<img class="appicon" src="icon.png" width="96" height="96" alt="Kelp Call app icon">
-<h1>Kelp Call</h1>
-<p class="lead">Hour-by-hour underwater visibility forecasts for 549 dive spots along the West Coast, about a week out: Rosarito and Ensenada, all of California, the Oregon coast, Washington from Long Beach to Puget Sound and the San Juans, and southern British Columbia from Victoria to Port Hardy.</p>
-<p>Built from satellite chlorophyll, swell exposure, wind and rain runoff, and tuned by your own dive log. Estimates only; dive at your own risk.</p>
-<p>A Species tab covers 29 Southern California fish and shellfish with photos, ID tips, where to find them, seasons and a summary of CDFW limits.</p>
-<p><b>Coming soon to the App Store for iPhone.</b></p>
-<ul class="links">
-  <li><a href="support.html">Support</a></li>
-  <li><a href="privacy.html">Privacy policy</a></li>
-</ul>
-<p class="muted">© 2026 Mason Chavez</p>
+<header class="bar">
+  <a class="brand" href="#top"><img src="img/patch.png" width="40" height="40" alt=""> Kelp Call</a>
+  <nav><a href="#where">Where</a><a href="#how">How it works</a><a href="support.html">Support</a></nav>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="copy">
+    <h1>Know the vis before you drive</h1>
+    <p class="voice">Is it worth the drive tomorrow morning?</p>
+    <p class="lead">Hour-by-hour underwater visibility for 549 dive spots, about a week out, from northern Baja to British Columbia. Built for spearfishers and freedivers, handy for any diver.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6845178187">Get it on the App Store</a>
+    <p class="small">Free for iPhone. No account, no ads, never asks for your location.</p>
+  </div>
+  <div class="night">
+    <img class="shot" src="img/forecast.jpg" width="640" height="1391" alt="Kelp Call forecast screen for Malibu and County Line: Point Dume 12 ft good, El Matador 8 ft fair, Leo Carrillo 11 ft good, with a row of daily visibility numbers for each spot">
+  </div>
+</section>
+
+<section id="where" class="band dark">
+  <h2>549 spots, five coastlines</h2>
+  <ul class="coast">
+    <li><b>Baja California</b><span>Rosarito and Ensenada</span></li>
+    <li><b>California</b><span>All of it, Catalina included</span></li>
+    <li><b>Oregon</b><span>The Oregon coast</span></li>
+    <li><b>Washington</b><span>Long Beach to Puget Sound and the San Juans</span></li>
+    <li><b>British Columbia</b><span>Victoria to Port Hardy</span></li>
+  </ul>
+</section>
+
+<section id="how" class="band">
+  <h2>How the number is made</h2>
+  <p class="intro">The forecast runs on your phone. It reads the water from space and the weather from the models, then learns from your own dives.</p>
+  <ul class="inputs">
+    <li><b>Satellite chlorophyll</b><span>Plankton blooms cloud the water. Daily satellite images from NASA show where they are.</span></li>
+    <li><b>Swell and surge</b><span>Each spot knows which way it faces and how deep it is, so a big west swell hits Point Dume differently from a cove.</span></li>
+    <li><b>Wind and rain runoff</b><span>Wind chop and runoff after rain can muddy a spot that was clean yesterday.</span></li>
+    <li><b>Tides</b><span>NOAA tide predictions for the hour you plan to get in.</span></li>
+    <li><b>Your dive log</b><span>Log the vis you actually saw and Kelp Call tunes future forecasts for that spot.</span></li>
+  </ul>
+  <p class="voice">A forecast, not a guarantee. Tap any spot for the hourly chart and a “Why this number” breakdown.</p>
+</section>
+
+<section class="band tabs">
+  <div><b>Forecast</b><span>Every spot in an area, a number in feet for each day.</span></div>
+  <div><b>Map</b><span>All spots, the NOAA nautical chart, charted reefs, rocks, kelp and wrecks, and marine protected areas.</span></div>
+  <div><b>Waves</b><span>Modelled wave height at each spot for the day you pick.</span></div>
+  <div><b>Dives</b><span>Your dive journal and species log. It stays on your phone.</span></div>
+  <div><b>Species</b><span>29 Southern California fish and shellfish with ID tips, seasons and a summary of CDFW limits.</span></div>
+  <div><b>Clear-water alerts</b><span>Optional. A notification at 6 PM the evening before clear water.</span></div>
+</section>
+
+<section class="band dark rules">
+  <h2>Know the lines</h2>
+  <p>Spots inside or next to a marine protected area are flagged with the rule type and a link to the state agency. Species limits are a summary: check the current regulations before you take anything. Dive at your own risk.</p>
+</section>
+
+<section class="band end">
+  <img src="img/patch.png" width="140" height="140" alt="Kelp Call club patch logo: a spear over three waves">
+  <h2>See you in the kelp</h2>
+  <a class="cta" href="https://apps.apple.com/app/id6845178187">Get it on the App Store</a>
+  <p class="small">Made on the West Coast by Mason Chavez.</p>
+</section>
 </main>
+
+<footer class="band foot">
+  <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:kelpcallanytime@gmail.com">kelpcallanytime@gmail.com</a></p>
+  <p>Data: Open-Meteo (CC BY 4.0), NASA GIBS, NOAA tides and charts, CDFW (CC BY 4.0). Map © OpenStreetMap contributors.</p>
+  <p>Kelp Call has no accounts and collects no personal data. App Store is a service mark of Apple Inc.</p>
+  <p>© 2026 Mason Chavez</p>
+</footer>
 </body>
 </html>
